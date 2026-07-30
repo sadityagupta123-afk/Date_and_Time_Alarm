@@ -68,7 +68,8 @@ Alarm_clock/
 ## 📷 Screenshots & Preview
 
 ### Application Interface Dashboard
-<img width="875" height="605" alt="Screenshot 2026-07-30 234203" src="https://github.com/user-attachments/assets/a88196af-b429-43fd-9573-09a515201e5b" />
+<img width="877" height="603" alt="Screenshot 2026-07-31 000143" src="https://github.com/user-attachments/assets/840c3532-dd10-41c6-ba02-8791781686d2" />
+
 ### 🔔 2. Active Alarm Ringing State Preview
 <img width="505" height="397" alt="Screenshot 2026-07-30 235925" src="https://github.com/user-attachments/assets/d7873fdc-f82a-4665-af14-2f1d523f481d" />
 
