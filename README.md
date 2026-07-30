@@ -55,7 +55,7 @@ Alarm_clock/
 * Ensure you have Java Development Kit (JDK 17 or higher) installed.
 * Ensure PowerShell script execution policies allow running local automation tools.
 
-### Execution Instructions
+### Execution Instructions 
 1. Open your terminal inside the project directory root.
 2. Execute the setup bypass automation script:
    ```powershell
@@ -68,7 +68,8 @@ Alarm_clock/
 ## 📷 Screenshots & Preview
 
 ### Application Interface Dashboard
-*Yahan aap apni image copy-paste ya drag-and-drop karein*
+<img width="875" height="605" alt="Screenshot 2026-07-30 234203" src="https://github.com/user-attachments/assets/a88196af-b429-43fd-9573-09a515201e5b" />
+
 
 ---
 
